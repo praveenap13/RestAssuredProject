@@ -1,0 +1,23 @@
+[
+  {
+  "id": 1,
+  "firstname": "Anchita",
+  "lastname": "Sharma",
+  "email": "anchita.sharma@codingninjas.com",
+  "gender": "female"
+  },
+  {
+  "id": 2,
+  "firstname": "Anshit",
+  "lastname": "Singh",
+  "email": "anshitsingh@codingninjas.com",
+  "gender": "Male"
+  },
+  {
+  "id": 3,
+  "firstname": "Stuti",
+  "lastname": "Jain",
+  "email": "stutijain@codingninjas.com",
+  "gender": "female"
+  }
+]
